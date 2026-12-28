@@ -1,0 +1,13 @@
+*{
+front-family: sans-serif;
+margin: 12;
+padding: 12;
+}
+body{
+color: #333;
+  padding: 32px 
+}
+h1{
+color: blue;
+ front: size 300px;
+}
