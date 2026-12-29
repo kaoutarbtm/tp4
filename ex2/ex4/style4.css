@@ -1,6 +1,15 @@
-/* Feuille de style additionnelle : ex2/ex4/style4.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+p[lang|="fr"] {
+    color:blue;
 }
-*/
+[href^="https"] {
+    color: green;
+}
+[src*=".png"] {
+    border: 8px solid gray;
+}
+[src*=".jpg" i]{
+    border: 8px solid purple;
+}
+[title*="important"] {
+    background: yellow;
+}
